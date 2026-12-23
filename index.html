@@ -1,7 +1,7 @@
 ﻿<!doctype html>
 <html lang="it">
 <head>
-<!-- cpet-tool {"tool": "tool_referto.html", "commit": "654d764de58ecfbaf1f933309aa84e0acb5f052b", "data": "2026-12-23", "nucleo": "edeebee23ac1a4c1156d2517c4b45d7fe7fba5919f433f1f69bc469156a6dcd8", "motore": "98ef633f8d9a8197dc687757ef8226cbe77ef0c215ecf5fa34983a957aa6e1ce", "stile": "1639e960d297cfd56132af3a2871c0f8e346f61dd6b8fd405f5253a7491b16fd", "sorgente": "c5f039a53b38beaec04d2f321ec76ba4959483c48700185c6cdddcee4c38ea45", "numeri_motore": 222, "numeri_pagina": 5} -->
+<!-- cpet-tool {"tool": "tool_referto.html", "commit": "b6d412f2be5b9ba52f9ca7bb2de1f86364b28436", "data": "2026-12-23", "nucleo": "88a28626cd4978e67c63d04061597c077bd002c0c564cd26fe26c960b0d5b732", "motore": "98ef633f8d9a8197dc687757ef8226cbe77ef0c215ecf5fa34983a957aa6e1ce", "stile": "1639e960d297cfd56132af3a2871c0f8e346f61dd6b8fd405f5253a7491b16fd", "sorgente": "c5f039a53b38beaec04d2f321ec76ba4959483c48700185c6cdddcee4c38ea45", "numeri_motore": 222, "numeri_pagina": 5} -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
@@ -260,7 +260,7 @@ html.js.motore-ko #nomotore{display:block}
   gestionale o documento da stampare — e il referto compare in quella forma. Ogni soglia viene dal nucleo dei numeri e porta il suo
   paragrafo. <strong>Azzera</strong>, in alto, ricomincia.</p>
   <div class="meta-row">
-    <span class="meta-chip"><strong>Numeri</strong> dal nucleo CPET al commit 654d764 · 23/12/2026</span>
+    <span class="meta-chip"><strong>Numeri</strong> dal nucleo CPET al commit b6d412f · 23/12/2026</span>
     <span class="meta-chip"><strong>Adulto</strong>: il pediatrico è fuori perimetro</span>
     <span class="meta-chip"><strong>Non contiene la decisione clinica</strong></span>
   </div>
@@ -591,7 +591,7 @@ html.js.motore-ko #nomotore{display:block}
 </div>
 
 <footer class="piede">
-  <p><strong>Da dove viene.</strong> Generato da <code>05_tool/costruisci.py</code> dal nucleo dei numeri <code>01_numeri/NUMERI-CPET.md</code> al commit <code>654d764</code> del 23/12/2026 (impronta <code>edeebee23ac1</code>): le 222 righe del motore e i 5 numeri di questa pagina portano il paragrafo del nucleo da cui vengono, e lo script ha controllato che vi stiano scritti. <strong>Non si corregge qui</strong>: si corregge il nucleo o la sorgente, poi si rigenera.</p>
+  <p><strong>Da dove viene.</strong> Generato da <code>05_tool/costruisci.py</code> dal nucleo dei numeri <code>01_numeri/NUMERI-CPET.md</code> al commit <code>b6d412f</code> del 23/12/2026 (impronta <code>88a28626cd49</code>): le 222 righe del motore e i 5 numeri di questa pagina portano il paragrafo del nucleo da cui vengono, e lo script ha controllato che vi stiano scritti. <strong>Non si corregge qui</strong>: si corregge il nucleo o la sorgente, poi si rigenera.</p>
   <p>Francesco Fugetto · Cardiologo pediatra · Università di Verona. Strumento di supporto alla refertazione: non sostituisce il giudizio clinico.</p>
 </footer>
 </div>
@@ -1597,7 +1597,7 @@ function compone(x) {
     "; calo della SpO₂ di " + it(V("spo2_calo"), 0) + " punti esatti letto come anormale (§5.4, §7.3)");
   mt.push("Nelle ipotesi, «PETCO₂ bassa» vuol dire sotto la soglia anormale della griglia che vale per la popolazione, o di quella della dispnea inspiegata se nessuna vale (§7.3); " +
     "la soglia precoce conta per le limitazioni cardiaca, vascolare polmonare e periferica, perché da sola non le separa (§17 riga 29)");
-  mt.push("Il referto ordina ipotesi e riporta soglie nella popolazione in cui sono nate: la decisione clinica resta guideline-directed e, dove serve, dell'Heart Team. I valori sono inseriti a mano: un valore sbagliato produce un referto sbagliato (nucleo CPET al commit 654d764)");
+  mt.push("Il referto ordina ipotesi e riporta soglie nella popolazione in cui sono nate: la decisione clinica resta guideline-directed e, dove serve, dell'Heart Team. I valori sono inseriti a mano: un valore sbagliato produce un referto sbagliato (nucleo CPET al commit b6d412f)");
   r.metodo = mt.map(frase);
 
   /* valori, per il documento */
