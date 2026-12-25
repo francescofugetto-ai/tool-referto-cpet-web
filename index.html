@@ -1,7 +1,7 @@
 ﻿<!doctype html>
 <html lang="it">
 <head>
-<!-- cpet-tool {"tool": "tool_referto.html", "commit": "b6d412f2be5b9ba52f9ca7bb2de1f86364b28436", "data": "2026-12-23", "nucleo": "88a28626cd4978e67c63d04061597c077bd002c0c564cd26fe26c960b0d5b732", "motore": "98ef633f8d9a8197dc687757ef8226cbe77ef0c215ecf5fa34983a957aa6e1ce", "stile": "1639e960d297cfd56132af3a2871c0f8e346f61dd6b8fd405f5253a7491b16fd", "sorgente": "c5f039a53b38beaec04d2f321ec76ba4959483c48700185c6cdddcee4c38ea45", "numeri_motore": 222, "numeri_pagina": 5} -->
+<!-- cpet-tool {"tool": "tool_referto.html", "commit": "b6d412f2be5b9ba52f9ca7bb2de1f86364b28436", "data": "2026-12-23", "nucleo": "88a28626cd4978e67c63d04061597c077bd002c0c564cd26fe26c960b0d5b732", "motore": "98ef633f8d9a8197dc687757ef8226cbe77ef0c215ecf5fa34983a957aa6e1ce", "stile": "1639e960d297cfd56132af3a2871c0f8e346f61dd6b8fd405f5253a7491b16fd", "sorgente": "cfc1975ad5661b7d58990c4cbc7411e174984cef10a13e4cab62e036c7fb5e82", "numeri_motore": 222, "numeri_pagina": 5} -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
@@ -198,9 +198,14 @@ b.n { font-weight:600; background:var(--accent-blue-bg); border-radius:3px; padd
 .nascosto { position:fixed; opacity:0; pointer-events:none; }
 .copiato { font-size:12.5px; color:var(--accent-green); font-weight:600; }
 @media print {
-  body * { visibility:hidden; }
-  #refDoc, #refDoc * { visibility:visible; }
-  #refDoc { position:absolute; left:0; top:0; width:100%; border:none; padding:0; }
+  /* resta solo il referto: il resto sparisce davvero. Con visibility:hidden il modulo teneva il suo spazio,
+     e la stampa usciva sempre lunga quanto il modulo, con le pagine bianche in coda */
+  body > *:not(.page), .page > *:not(#cartaRef), #cartaRef .uscita, #cartaRef .azioni { display:none !important; }
+  body, .page, #cartaRef { background:#fff !important; border:none !important; margin:0 !important; padding:0 !important; max-width:none !important; box-shadow:none !important; }
+  #refDoc, #refTesto { border:none; padding:0; background:#fff; color:#0B0B0B; }
+  #refDoc h2 { break-after:avoid; page-break-after:avoid; }
+  #refDoc tr { break-inside:avoid; page-break-inside:avoid; }
+  #refDoc > .righe:last-child { break-before:avoid; page-break-before:avoid; }
   @page { size:A4; margin:12mm; }
 }
 </style>
@@ -552,7 +557,7 @@ html.js.motore-ko #nomotore{display:block}
 </div>
 
 <div class="stage"><span class="stage-n" data-libero>6</span><span class="stage-t">Il referto</span><span class="stage-w">conclusioni in testa</span></div>
-<div class="card">
+<div class="card" id="cartaRef">
   <div class="uscita">
     <span class="fl">Che uscita vuoi?</span>
     <span class="seg">
